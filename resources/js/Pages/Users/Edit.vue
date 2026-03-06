@@ -72,7 +72,7 @@ export default {
   methods: {
     update() {
       this.form.post(`/users/${this.user.id}`, {
-        onSuccess: () => this.form.reset('password', 'photo'),
+        success: () => this.form.reset('password', 'photo'),
       })
     },
     destroy() {
